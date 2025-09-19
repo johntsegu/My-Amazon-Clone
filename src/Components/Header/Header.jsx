@@ -1,7 +1,7 @@
 import React, { useContext } from "react";
 import style from "./header.module.css";
 import { Link } from "react-router-dom";
-import amazon_logo from "../../../public/amazon_PNG11.png";
+import amazon_logo from "../../assets/amazon_PNG11.png";
 import { CiSearch } from "react-icons/ci";
 import { IoLocationOutline } from "react-icons/io5";
 import { FaShoppingCart } from "react-icons/fa";

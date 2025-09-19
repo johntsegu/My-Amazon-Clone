@@ -2,7 +2,7 @@ import React from "react";
 import style from "./footer.module.css";
 import { Link } from "react-router-dom";
 import Header from "../Header/Header";
-import amazon_logo from "../../../public/amazon_PNG11.png";
+import amazon_logo from "../../assets/amazon_PNG11.png";
 const Footer = () => {
   return (
     <>
